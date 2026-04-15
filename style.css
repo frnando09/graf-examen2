@@ -1,0 +1,41 @@
+:root {
+    --azul-cielo: #87CEEB;
+    --verde-pasto: #7CFC00;
+}
+
+body {
+    background-color: #f0f8ff; /* Azul muy claro de fondo general */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+    background-color: var(--azul-cielo);
+    color: white;
+}
+
+#game-wrapper {
+    width: 1000px;
+    height: 600px;
+    background-color: #ddd;
+}
+
+/* Estilo del Menú con fondo de montaña */
+#menu-inicio {
+    background: linear-gradient(rgba(135, 206, 235, 0.4), rgba(124, 252, 0, 0.4)), url('assets/pino.png');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Estilo del Juego con fondo de montaña  */
+#gameCanvas {
+    background-image: url('assets/montaña.jpeg');
+    background-size: cover;
+    display: block;
+    /* Puntero Personalizado  */
+    cursor: url('assets/pistola.png'), crosshair;
+}
+
+#btn-jugar:hover {
+    transform: scale(1.05);
+    background-color: #45a049;
+}
